@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Model Alpha",
+      "accuracy": 91,
+      "robustness": 84,
+      "speed": 72,
+      "cost_efficiency": 63
+    },
+    {
+      "name": "Model Beta",
+      "accuracy": 87,
+      "robustness": 79,
+      "speed": 88,
+      "cost_efficiency": 81
+    },
+    {
+      "name": "Model Gamma",
+      "accuracy": 78,
+      "robustness": 92,
+      "speed": 54,
+      "cost_efficiency": 47
+    }
+  ]
+}
