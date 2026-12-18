@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" fill="#07090f"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#f3f6fb">ARA 2048 · Model Evaluation Notebook — demo scores</text>
+<text x="24" y="72" font-size="15" fill="#e5ebf5">Model Alpha</text><rect x="230" y="56" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="56" width="358" height="20" rx="6" fill="#f472b6"/><text x="682" y="72" font-size="15" font-weight="bold" fill="#f472b6">81.3</text>
+<text x="24" y="116" font-size="15" fill="#e5ebf5">Model Beta</text><rect x="230" y="100" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="100" width="371" height="20" rx="6" fill="#f472b6"/><text x="682" y="116" font-size="15" font-weight="bold" fill="#f472b6">84.3</text>
+<text x="24" y="160" font-size="15" fill="#e5ebf5">Model Gamma</text><rect x="230" y="144" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="144" width="317" height="20" rx="6" fill="#f472b6"/><text x="682" y="160" font-size="15" font-weight="bold" fill="#f472b6">72.1</text>
+<text x="24" y="204" font-size="15" fill="#e5ebf5">Model Delta</text><rect x="230" y="188" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="188" width="369" height="20" rx="6" fill="#f472b6"/><text x="682" y="204" font-size="15" font-weight="bold" fill="#f472b6">83.9</text>
+<text x="24" y="248" font-size="15" fill="#e5ebf5">Model Epsilon</text><rect x="230" y="232" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="232" width="333" height="20" rx="6" fill="#f472b6"/><text x="682" y="248" font-size="15" font-weight="bold" fill="#f472b6">75.6</text>
+<text x="24" y="292" font-size="15" fill="#e5ebf5">Model Zeta</text><rect x="230" y="276" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="276" width="348" height="20" rx="6" fill="#f472b6"/><text x="682" y="292" font-size="15" font-weight="bold" fill="#f472b6">79.2</text>
+</svg>
